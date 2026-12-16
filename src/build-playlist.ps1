@@ -177,11 +177,10 @@ function Write-M3U($channels, $path, $note) {
     foreach ($c in $channels) {
         $tid = Get-EpgId $c.display
         if (-not $tid) { $tid = '' }
-        $i = 0
+        # 同名频道自动合并备用线路：主源与备用源使用完全相同的频道名和 tvg-id，
+        # 支持同名/同 tvg-id 合并的播放器会自动把后续线路作为备用线路。
         foreach ($u in $c.urls) {
-            $i++
-            $tag = if ($i -eq 1) { $c.display } else { "$($c.display)·备用$($i - 1)" }
-            [void]$sb.AppendLine(('#EXTINF:-1 tvg-id="{0}" tvg-name="{2}" tvg-logo="" group-title="{1}",{3}' -f $tid, $c.cat, $c.display, $tag))
+            [void]$sb.AppendLine(('#EXTINF:-1 tvg-id="{0}" tvg-name="{2}" tvg-logo="" group-title="{1}",{3}' -f $tid, $c.cat, $c.display, $c.display))
             [void]$sb.AppendLine($u.url)
         }
     }
