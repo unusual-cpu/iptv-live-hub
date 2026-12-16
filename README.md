@@ -28,17 +28,17 @@
 
 | 镜像 | 主列表 `playlist.m3u8` | 说明 |
 |---|---|---|
-| **jsDelivr（gcore）** | `https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8` | 国内实测可直连，全球 CDN |
-| **jsDelivr（fastly）** | `https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8` | jsDelivr 备选节点 |
-| **gh-proxy** | `https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代 |
-| **ghproxy.net** | `https://ghproxy.net/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代 |
-| **GitHub Pages** | `https://unusual-cpu.github.io/iptv-live-hub/playlist.m3u8` | 需等待 Pages 生效；首页 `https://unusual-cpu.github.io/iptv-live-hub/` |
+| **gh-proxy（国内推荐）** | `https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代，实测更新即时 |
+| **ghproxy.net** | `https://ghproxy.net/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代，实测更新即时 |
+| **GitHub Pages** | `https://unusual-cpu.github.io/iptv-live-hub/playlist.m3u8` | 首页 `https://unusual-cpu.github.io/iptv-live-hub/` |
+| **jsDelivr（gcore）** | `https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8` | 国内实测可直连，分支缓存可能延迟数小时 |
+| **jsDelivr（fastly）** | `https://fastly.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8` | jsDelivr 备选节点，同样有缓存延迟 |
 
 精选列表 `cctv-weishi.m3u8` 把上面的 `playlist.m3u8` 换成 `cctv-weishi.m3u8` 即可，例如：
 
 ```text
-https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8
 https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8
+https://ghproxy.net/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8
 https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 ```
 
@@ -65,8 +65,8 @@ https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 ### 全部订阅链接
 
 - 主页（含统计、说明、链接）：`https://unusual-cpu.github.io/iptv-live-hub/`
-- 国内镜像订阅：`https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8`
-- 国内反代订阅：`https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8`
+- 国内反代订阅（推荐）：`https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8`
+- 国内 CDN 订阅（有缓存延迟）：`https://gcore.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8`
 - GitHub 原始订阅：`https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8`
 
 ### 播放器使用
