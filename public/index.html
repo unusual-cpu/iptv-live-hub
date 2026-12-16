@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV 直播源自动测速 · 可用 M3U8</title>
+<style>
+  :root { color-scheme: light dark; --bd: rgba(128,128,128,.25); --ac: #2563eb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.65; }
+  main { max-width: 920px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 1.7rem; margin: 0 0 6px; }
+  .sub { opacity: .7; font-size: .92rem; margin-bottom: 22px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin: 18px 0 26px; }
+  .card { border: 1px solid var(--bd); border-radius: 12px; padding: 14px; }
+  .card b { display: block; font-size: 1.45rem; }
+  .card span { opacity: .7; font-size: .85rem; }
+  h2 { font-size: 1.15rem; margin: 26px 0 10px; }
+  ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.links li { border: 1px solid var(--bd); border-radius: 10px; padding: 12px 14px; }
+  ul.links a { color: var(--ac); text-decoration: none; font-weight: 600; }
+  ul.links a:hover { text-decoration: underline; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+  pre { border: 1px solid var(--bd); border-radius: 10px; padding: 12px; overflow-x: auto; font-size: .86rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { border-bottom: 1px solid var(--bd); text-align: left; padding: 7px 8px; }
+  .note { font-size: .86rem; opacity: .75; margin-top: 22px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>IPTV 直播源自动测速</h1>
+  <div class="sub">GitHub Actions 多轮检测 · 通过 ≥3 次才收录 · 按 CCTV 台序排序 · 附 EPG 节目单 · 最后更新（UTC） 2026-12-16 06:30</div>
+
+  <div class="cards">
+    <div class="card"><b>269</b><span>频道数</span></div>
+    <div class="card"><b>390</b><span>可用地址</span></div>
+    <div class="card"><b>66</b><span>带备用源的频道</span></div>
+    <div class="card"><b>110 / 269</b><span>EPG 匹配</span></div>
+  </div>
+
+  <h2>播放列表（M3U8）</h2>
+  <ul class="links">
+    <li><a href="./playlist.m3u8">playlist.m3u8</a> — 主列表，全部可用频道，每个频道含不同主机备用源（有则写）</li>
+    <li><a href="./cctv-weishi.m3u8">cctv-weishi.m3u8</a> — 只保留央视频道 + 卫视频道的精选版</li>
+    <li><a href="./backup-2pass.m3u8">backup-2pass.m3u8</a> — 未达 ≥3 次标准、仅通过 2 轮的备选源</li>
+  </ul>
+
+  <h2>EPG 节目单</h2>
+  <pre>https://epg.cc.cd/epg.xml</pre>
+  <p>主列表头部已写入 <code>x-tvg-url</code> 与 <code>url-tvg</code>，每条频道的 <code>tvg-id</code> 已按 epg.cc.cd 的频道编号映射，播放器可直接加载节目单。</p>
+
+  <h2>订阅地址（可在 TVBox / APTV / DIYP / PotPlayer 等使用）</h2>
+  <pre id="raw-url">https://raw.githubusercontent.com/&lt;owner&gt;/&lt;repo&gt;/gh-pages/playlist.m3u8</pre>
+  <p>把 <code>&lt;owner&gt;/&lt;repo&gt;</code> 换成你的 GitHub 用户名和仓库名即可；若启用了 GitHub Pages，也可以用 <code>https://&lt;owner&gt;.github.io/&lt;repo&gt;/playlist.m3u8</code>。</p>
+
+  <h2>响应最快 10 个频道（主源）</h2>
+  <table>
+    <thead><tr><th>频道</th><th>分类</th><th>TTFB</th><th>实测吞吐</th><th>备用源</th></tr></thead>
+    <tbody>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+<tr><td>TRTWorld</td><td></td><td>1130 ms</td><td>669.3 kbps</td><td>0</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">测速在本项目 GitHub Actions 运行器上完成，受运营商与地区影响结果会有差异；本仓库只汇总公开的开源列表，不托管任何直播流，仅供技术学习与测试。</p>
+  <p class="note"><a href="./report.md">查看完整测速报告</a> · <a href="./stats.json">stats.json</a> · <a href="./channels.csv">channels.csv</a> · <a href="./sources.csv">sources.csv</a></p>
+</main>
+</body>
+</html>

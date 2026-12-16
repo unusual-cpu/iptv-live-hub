@@ -1,0 +1,264 @@
+{
+  "updated_at": "2026-12-16T06:30:27Z",
+  "rounds": 4,
+  "min_passes": 3,
+  "sources_downloaded": 174,
+  "candidates_total": 43917,
+  "candidates_tested": 33548,
+  "passed_sources": 677,
+  "channels": 269,
+  "urls": 390,
+  "channels_with_backup": 66,
+  "channels_with_two_backups": 55,
+  "channels_with_one_backup": 11,
+  "channels_without_backup": 203,
+  "epg_url": "https://epg.cc.cd/epg.xml",
+  "epg_matched": 110,
+  "epg_total": 269,
+  "median_ttfb_ms": 545,
+  "median_kbps": 115.6,
+  "median_ratio": 1.35,
+  "pass_distribution": {
+    "4": 714,
+    "3": 108,
+    "2": 145,
+    "1": 379,
+    "0": 175
+  },
+  "categories": {
+    "央视频道": 24,
+    "卫视频道": 42,
+    "地方频道": 122,
+    "电影频道": 9,
+    "纪录频道": 4,
+    "体育频道": 2,
+    "新闻频道": 7,
+    "少儿频道": 9,
+    "国际及其他": 11,
+    "其他": 39
+  },
+  "top_fast": [
+    {
+      "name": "天津卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 37,
+      "kbps": 1181.8,
+      "ratio": 1.41,
+      "backups": 2
+    },
+    {
+      "name": "CCTV-8",
+      "category": "央视频道",
+      "ttfb_ms": 38,
+      "kbps": 188.1,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "广东卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 51,
+      "kbps": 474.1,
+      "ratio": 1.23,
+      "backups": 2
+    },
+    {
+      "name": "安徽卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 63,
+      "kbps": 377.6,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "CCTV-9",
+      "category": "央视频道",
+      "ttfb_ms": 74,
+      "kbps": 124.3,
+      "ratio": 1.04,
+      "backups": 2
+    },
+    {
+      "name": "东方卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 84,
+      "kbps": 133.4,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "江西卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 110,
+      "kbps": 218.4,
+      "ratio": 1.21,
+      "backups": 2
+    },
+    {
+      "name": "河南卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 114,
+      "kbps": 267.6,
+      "ratio": 1.17,
+      "backups": 2
+    },
+    {
+      "name": "河北卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 114,
+      "kbps": 168.9,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "辽宁卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 115,
+      "kbps": 222.9,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "江苏卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 116,
+      "kbps": 179.8,
+      "ratio": 1.12,
+      "backups": 2
+    },
+    {
+      "name": "CCTV-13",
+      "category": "央视频道",
+      "ttfb_ms": 116,
+      "kbps": 121.1,
+      "ratio": 1.12,
+      "backups": 2
+    },
+    {
+      "name": "CETV1",
+      "category": "其他",
+      "ttfb_ms": 129,
+      "kbps": 57.0,
+      "ratio": 1.2,
+      "backups": 2
+    },
+    {
+      "name": "平湖新闻",
+      "category": "地方频道",
+      "ttfb_ms": 132,
+      "kbps": 101.1,
+      "ratio": 2.23,
+      "backups": 0
+    },
+    {
+      "name": "深圳卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 133,
+      "kbps": 181.4,
+      "ratio": 1.23,
+      "backups": 2
+    },
+    {
+      "name": "凤凰卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 137,
+      "kbps": 279.9,
+      "ratio": 1.17,
+      "backups": 0
+    },
+    {
+      "name": "湖南卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 142,
+      "kbps": 266.3,
+      "ratio": 1.19,
+      "backups": 2
+    },
+    {
+      "name": "浙江卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 144,
+      "kbps": 1047.4,
+      "ratio": 2.68,
+      "backups": 2
+    },
+    {
+      "name": "四川卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 146,
+      "kbps": 53.1,
+      "ratio": 0.92,
+      "backups": 2
+    },
+    {
+      "name": "CCTV-5",
+      "category": "央视频道",
+      "ttfb_ms": 149,
+      "kbps": 2105.6,
+      "ratio": 100.0,
+      "backups": 2
+    }
+  ],
+  "top_speed": [
+    {
+      "name": "CCTV-5",
+      "kbps": 2105.6,
+      "ttfb_ms": 149,
+      "backups": 2
+    },
+    {
+      "name": "NDTV24×7",
+      "kbps": 1221.9,
+      "ttfb_ms": 1080,
+      "backups": 0
+    },
+    {
+      "name": "天津卫视",
+      "kbps": 1181.8,
+      "ttfb_ms": 37,
+      "backups": 2
+    },
+    {
+      "name": "DW西班牙语",
+      "kbps": 1164.4,
+      "ttfb_ms": 1888,
+      "backups": 0
+    },
+    {
+      "name": "东莞综合",
+      "kbps": 1090.0,
+      "ttfb_ms": 1718,
+      "backups": 0
+    },
+    {
+      "name": "浙江卫视",
+      "kbps": 1047.4,
+      "ttfb_ms": 144,
+      "backups": 2
+    },
+    {
+      "name": "南宁影视娱乐",
+      "kbps": 1003.0,
+      "ttfb_ms": 4140,
+      "backups": 0
+    },
+    {
+      "name": "KartoonChannel",
+      "kbps": 851.2,
+      "ttfb_ms": 2614,
+      "backups": 0
+    },
+    {
+      "name": "SkyNews",
+      "kbps": 836.3,
+      "ttfb_ms": 3271,
+      "backups": 0
+    },
+    {
+      "name": "TRTWorld",
+      "kbps": 669.3,
+      "ttfb_ms": 1130,
+      "backups": 0
+    }
+  ]
+}

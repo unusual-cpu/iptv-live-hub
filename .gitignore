@@ -1,0 +1,21 @@
+# 本地工作目录
+/work/
+/results/
+/sources/
+/sources_20261216/
+/scripts/
+*.part
+*.log
+
+# 旧的本地输出文件（仓库只跟踪 public/ 下的发布产物）
+/*.m3u
+/*.m3u8
+/*.md
+!/README.md
+/检测报告.md
+
+# 编辑器 / 系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,78 @@
+name: Update IPTV Playlist
+
+on:
+  schedule:
+    # 每天 UTC 22:00 与 10:00（北京时间 06:00 与 18:00）自动检测并更新
+    - cron: '0 22,10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'config/**'
+      - 'site/**'
+      - '.github/workflows/update-playlist.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-playlist-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      ROUNDS: '4'
+      MIN_PASSES: '3'
+      FIRST_CONCURRENCY: '192'
+      RECHECK_CONCURRENCY: '96'
+      ROUND_WAIT_SECONDS: '30'
+      MAX_CANDIDATES: '0'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check PowerShell version
+        shell: pwsh
+        run: $PSVersionTable.PSVersion.ToString()
+
+      - name: Fetch, test and build playlist
+        shell: pwsh
+        run: ./src/run-all.ps1
+
+      - name: Append report to job summary
+        if: success()
+        shell: pwsh
+        run: |
+          if (Test-Path public/report.md) {
+            Get-Content public/report.md -Raw -Encoding UTF8 | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          }
+
+      - name: Show output files
+        if: success()
+        shell: pwsh
+        run: Get-ChildItem public | Select-Object Name, Length, LastWriteTime | Format-Table -AutoSize
+
+      - name: Upload playlist artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-playlist
+          path: public/
+          retention-days: 30
+
+      - name: Publish to gh-pages branch
+        if: success()
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          force_orphan: true
+          user_name: 'github-actions[bot]'
+          user_email: 'github-actions[bot]@users.noreply.github.com'
+          commit_message: 'chore: update IPTV playlist (${{ github.run_number }})'
