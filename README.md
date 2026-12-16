@@ -17,7 +17,7 @@
   - **倍速比**：实测下载速度 ÷ 由 `#EXTINF` 反推的流码率（≥1 表示跟得上播放）。
 - **备用源**：同一频道自动选取来自**不同主机**的备用源（最多 3 条，主源 + 备用1 + 备用2）；没有可用备用主机时不写备用条目，不硬凑。
 - **排序规范**：`CCTV-1 → CCTV-2 → … → CCTV-5 → CCTV-5+ → … → CCTV-17 → CGTN`，然后按行政区顺序排列卫视与地方频道。
-- **EPG 节目单**：列表头写入 `x-tvg-url="https://epg.cc.cd/epg.xml"`，`tvg-id` 按 epg.cc.cd 的频道表自动映射（央视全量覆盖）。
+- **EPG 节目单**：列表头写入国内可直连的 `x-tvg-url="http://epg.51zmt.top:8000/e.xml"`，`tvg-id` 按 51zmt（老张 EPG）频道编号自动映射（CCTV 全量 + 主要卫视覆盖）。
 - **自动发布**：每天定时检测（北京时间 06:00 / 18:00），也可手动触发；结果自动推送到 `gh-pages` 分支并上传 Artifact。
 
 ## 订阅地址（国内可用镜像）
@@ -54,7 +54,9 @@ https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 | `channels.csv` | 各频道主源速度、备用数量、EPG | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/channels.csv` |
 | `sources.csv` | 每条地址的速度、通过次数、来源 | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/sources.csv` |
 
-**EPG 节目单地址**：`https://epg.cc.cd/epg.xml`（已写入播放列表头部，一般无需手动填写）。
+**EPG 节目单地址**：`http://epg.51zmt.top:8000/e.xml`（国内可直连，已写入播放列表头部，一般无需手动填写）。
+
+> 51zmt 也是国内 IPTV 播放器常用的老张 EPG，支持 XMLTV 格式，更新及时。
 
 > 仓库 `main` 分支的 `public/` 目录里也放了一份初始结果（本地测试生成），在 Actions 首次跑完前可以先用：  
 > `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/main/public/playlist.m3u8`  
@@ -69,7 +71,7 @@ https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 
 ### 播放器使用
 
-- **TVBox / 影视仓**：配置地址填主列表 `playlist.m3u8` 的链接；设置里把 EPG 地址设为 `https://epg.cc.cd/epg.xml`。
+- **TVBox / 影视仓**：配置地址填主列表 `playlist.m3u8` 的链接；设置里把 EPG 地址设为 `http://epg.51zmt.top:8000/e.xml`。
 - **APTV / DIYP / 电视家类播放器**：添加 M3U 播放列表链接即可，列表自带 `tvg-id` 与 EPG 地址。
 - **PotPlayer / VLC**：打开网络串流，填主列表链接；VLC 可在「媒体 → 打开网络串流」里粘贴。
 - 某个频道打不开时，播放器里会看到同名的 `频道名·备用1`、`频道名·备用2`，切换即可。
@@ -101,7 +103,7 @@ https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 ├─ config/
 │  ├─ sources.ps1                           # 开源列表来源配置
 │  ├─ spx-files.txt                         # SPX372928/MyIPTV 的文件清单
-│  └─ epg_channels.csv                      # epg.cc.cd 频道 id 映射表
+│  └─ epg_channels.csv                      # 51zmt 频道 id 映射表
 ├─ src/
 │  ├─ prober2.cs                            # C# 测速探针（HLS 解析 + 字节校验 + TTFB/吞吐）
 │  ├─ run-all.ps1                           # 一键流水线

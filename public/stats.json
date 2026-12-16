@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:01:44Z",
+  "updated_at": "2026-12-16T07:37:52Z",
   "rounds": 4,
   "min_passes": 3,
   "sources_downloaded": 174,
@@ -12,8 +12,8 @@
   "channels_with_two_backups": 55,
   "channels_with_one_backup": 11,
   "channels_without_backup": 203,
-  "epg_url": "https://epg.cc.cd/epg.xml",
-  "epg_matched": 110,
+  "epg_url": "http://epg.51zmt.top:8000/e.xml",
+  "epg_matched": 58,
   "epg_total": 269,
   "median_ttfb_ms": 545,
   "median_kbps": 115.6,

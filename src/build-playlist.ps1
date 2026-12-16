@@ -141,14 +141,14 @@ if ($chGood.Count -eq 0) { throw "没有达到 $minPasses/$roundsTotal 通过标
 $namesGood = @{}; $chGood | ForEach-Object { $namesGood[$_.display] = 1 }
 $chWeak = @(@(Build-Channels $weak 3) | Where-Object { -not $namesGood.ContainsKey($_.display) })
 
-# ---------------- EPG 映射（epg.cc.cd 的频道表） ----------------
+# ---------------- EPG 映射（51zmt 的频道表，国内可直连） ----------------
 $epgMap = @{}
 $epgCsv = Join-Path $Root 'config/epg_channels.csv'
 $rows = Import-Csv -LiteralPath $epgCsv -Encoding UTF8
 foreach ($r in ($rows | Sort-Object @{ e = { $_.id -like 'x-*' } }, @{ e = { $_.display.Length } }, id)) {
     if (-not $epgMap.ContainsKey($r.norm2)) { $epgMap[$r.norm2] = $r.id }
 }
-$epgAlias = @{ '凤凰卫视' = 'x-凤凰中文'; '央视梨园' = 'x-梨园'; '梨园频道' = 'x-梨园频道' }
+$epgAlias = @{ '凤凰卫视' = '141'; '央视梨园' = '1645'; '梨园频道' = '1645'; '海南卫视' = '37'; '上海卫视' = '31' }
 function Get-EpgId([string]$name) {
     if ([string]::IsNullOrWhiteSpace($name)) { return $null }
     if ($epgAlias.ContainsKey($name)) { return $epgAlias[$name] }
@@ -168,7 +168,7 @@ function Get-EpgId([string]$name) {
     return $null
 }
 
-$EPG_URL = 'https://epg.cc.cd/epg.xml'
+$EPG_URL = 'http://epg.51zmt.top:8000/e.xml'
 function Write-M3U($channels, $path, $note) {
     $sb = [System.Text.StringBuilder]::new()
     [void]$sb.AppendLine("#EXTM3U x-tvg-url=`"$EPG_URL`" url-tvg=`"$EPG_URL`"")
@@ -190,7 +190,7 @@ function Write-M3U($channels, $path, $note) {
 
 $mainPath = Join-Path $pub 'playlist.m3u8'
 $selected = @($chGood | Where-Object { $_.cat -in @('央视频道', '卫视频道') })
-Write-M3U $chGood $mainPath "$roundsTotal 轮测速通过 ≥$minPasses 次 · $($chGood.Count) 个频道 · 按 CCTV 台序排序 · 同频道不同主机备用源 · EPG: epg.cc.cd"
+Write-M3U $chGood $mainPath "$roundsTotal 轮测速通过 ≥$minPasses 次 · $($chGood.Count) 个频道 · 按 CCTV 台序排序 · 同频道不同主机备用源 · EPG: 51zmt"
 Write-M3U $selected (Join-Path $pub 'cctv-weishi.m3u8') "央视+卫视测速精选 · $($selected.Count) 个频道"
 Write-M3U $chWeak (Join-Path $pub "backup-2pass.m3u8") "仅通过 $weakPass/$roundsTotal 次，未达标准 · $($chWeak.Count) 个频道"
 
@@ -329,7 +329,7 @@ foreach ($t in $topSpeed) { $md.Add("| $($t.name) | $($t.kbps) kbps | $($t.ttfb_
 $md.Add('')
 $md.Add('## EPG 节目单')
 $md.Add('')
-$md.Add("- 列表头部已写入 ``x-tvg-url=`"$EPG_URL`"`` 与 ``url-tvg``，``tvg-id`` 按 epg.cc.cd 频道编号映射。")
+$md.Add("- 列表头部已写入 ``x-tvg-url=`"$EPG_URL`"`` 与 ``url-tvg``，``tvg-id`` 按 51zmt（老张 EPG）频道编号映射；该地址位于国内，已实测可直连。")
 $md.Add("- 匹配 $epgHit / $($chGood.Count) 个频道；未匹配 $($epgMiss.Count) 个（多为市县级地方台、付费频道或外语频道，EPG 源未收录，``tvg-id`` 留空，不影响播放）。")
 $md.Add('')
 $md.Add('## 说明')
