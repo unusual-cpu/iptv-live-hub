@@ -1,4 +1,7 @@
-# IPTV 直播源自动测速与发布
+# IPTV Live Hub · IPTV 直播源自动测速与发布
+
+> 自动抓取 GitHub 开源 IPTV 列表 → 多轮可用性与播放速度检测 → 发布带 EPG、备用源的 M3U8  
+> 仓库地址：<https://github.com/unusual-cpu/iptv-live-hub>
 
 一个完全运行在 **GitHub Actions** 上的开源 IPTV 直播源项目：自动抓取 GitHub 上公开的开源直播源列表，对每条地址做多轮可用性 + 播放速度检测，筛选出稳定可用的源，生成带 **EPG 节目单** 与 **备用源** 的 M3U8 播放列表，并自动发布到 GitHub。
 
@@ -17,32 +20,51 @@
 - **EPG 节目单**：列表头写入 `x-tvg-url="https://epg.cc.cd/epg.xml"`，`tvg-id` 按 epg.cc.cd 的频道表自动映射（央视全量覆盖）。
 - **自动发布**：每天定时检测（北京时间 06:00 / 18:00），也可手动触发；结果自动推送到 `gh-pages` 分支并上传 Artifact。
 
-## 订阅地址
+## 订阅地址（国内可用镜像）
 
-把 `<owner>/<repo>` 换成你的 GitHub 用户名和仓库名：
+> 主列表、精选列表、备选列表、报告、统计在所有地址上都同步更新；任选一个能打开的即可。
 
-| 文件 | 说明 | 推荐订阅地址 |
+### 国内镜像（优先推荐）
+
+| 镜像 | 主列表 `playlist.m3u8` | 说明 |
 |---|---|---|
-| `playlist.m3u8` | 主列表（全部可用频道，含备用源） | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/playlist.m3u8` |
-| `cctv-weishi.m3u8` | 央视 + 卫视精选 | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/cctv-weishi.m3u8` |
-| `backup-2pass.m3u8` | 仅通过 2 轮的备选源（不保证稳定） | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/backup-2pass.m3u8` |
-| `report.md` | 本次测速报告 | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/report.md` |
-| `stats.json` | 机器可读统计 | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/stats.json` |
-| `channels.csv` | 各频道主源速度、备用数量、EPG | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/channels.csv` |
-| `sources.csv` | 每条地址的速度、通过次数、来源 | `https://raw.githubusercontent.com/<owner>/<repo>/gh-pages/sources.csv` |
+| **jsDelivr** | `https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8` | 国内通常可直连，全球 CDN |
+| **gh-proxy** | `https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代 |
+| **ghproxy.net** | `https://ghproxy.net/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` | GitHub 文件反代 |
+| **GitHub Pages** | `https://unusual-cpu.github.io/iptv-live-hub/playlist.m3u8` | 需等待 Pages 生效；首页 `https://unusual-cpu.github.io/iptv-live-hub/` |
 
-如果启用了 GitHub Pages（见下文），还可以使用：
+精选列表 `cctv-weishi.m3u8` 把上面的 `playlist.m3u8` 换成 `cctv-weishi.m3u8` 即可，例如：
 
 ```text
-https://<owner>.github.io/<repo>/playlist.m3u8
-https://<owner>.github.io/<repo>/cctv-weishi.m3u8
-https://<owner>.github.io/<repo>/            # 带统计和订阅链接的首页
+https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8
+https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8
+https://unusual-cpu.github.io/iptv-live-hub/cctv-weishi.m3u8
 ```
+
+### GitHub 源地址
+
+| 文件 | 说明 | 地址 |
+|---|---|---|
+| `playlist.m3u8` | 主列表（全部可用频道，含备用源） | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8` |
+| `cctv-weishi.m3u8` | 央视 + 卫视精选 | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/cctv-weishi.m3u8` |
+| `backup-2pass.m3u8` | 仅通过 2 轮的备选源（不保证稳定） | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/backup-2pass.m3u8` |
+| `report.md` | 本次测速报告 | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/report.md` |
+| `stats.json` | 机器可读统计 | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/stats.json` |
+| `channels.csv` | 各频道主源速度、备用数量、EPG | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/channels.csv` |
+| `sources.csv` | 每条地址的速度、通过次数、来源 | `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/sources.csv` |
 
 **EPG 节目单地址**：`https://epg.cc.cd/epg.xml`（已写入播放列表头部，一般无需手动填写）。
 
-> 仓库 `main` 分支的 `public/` 目录里也放了一份初始结果（本地测试生成），在 Actions 首次跑完前可以先用：
-> `https://raw.githubusercontent.com/<owner>/<repo>/main/public/playlist.m3u8`
+> 仓库 `main` 分支的 `public/` 目录里也放了一份初始结果（本地测试生成），在 Actions 首次跑完前可以先用：  
+> `https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/main/public/playlist.m3u8`  
+> 镜像：`https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@main/public/playlist.m3u8`
+
+### 全部订阅链接
+
+- 主页（含统计、说明、链接）：`https://unusual-cpu.github.io/iptv-live-hub/`
+- 国内镜像订阅：`https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8`
+- 国内反代订阅：`https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8`
+- GitHub 原始订阅：`https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8`
 
 ### 播放器使用
 
@@ -51,21 +73,14 @@ https://<owner>.github.io/<repo>/            # 带统计和订阅链接的首页
 - **PotPlayer / VLC**：打开网络串流，填主列表链接；VLC 可在「媒体 → 打开网络串流」里粘贴。
 - 某个频道打不开时，播放器里会看到同名的 `频道名·备用1`、`频道名·备用2`，切换即可。
 
-## 如何发布到 GitHub
+## Fork 与自建（可选）
 
-1. 在 GitHub 新建一个公开仓库（例如 `iptv-playlist`）。
-2. 本目录已经完成 `git init`、首次提交和 `main` 分支设置，绑定远程仓库并推送即可：
+本仓库已发布在 <https://github.com/unusual-cpu/iptv-live-hub>，直接订阅即可。想用自己的仓库跑一份：
 
-```powershell
-git remote add origin https://github.com/<owner>/<repo>.git
-git push -u origin main
-```
-
-如果使用的是没有 `.git` 的副本，先执行 `git init; git add .; git commit -m "feat: IPTV auto-test workflow"; git branch -M main`。
-
-3. 打开仓库 `Settings → Actions → General → Workflow permissions`，选择 **Read and write permissions** 并保存（让工作流可以推送 `gh-pages` 分支）。
-4. 打开 `Actions` 页面，点击 **Update IPTV Playlist → Run workflow** 手动跑一次（之后每天定时自动跑）。
-5. （可选，推荐）`Settings → Pages → Branch` 选择 `gh-pages` 分支的 `/ (root)` 并保存，即可获得 `https://<owner>.github.io/<repo>/` 首页与订阅地址。
+1. Fork 本仓库（或复制项目文件新建仓库），修改 `README.md`、`site/index.template.html` 里的用户名/仓库名。
+2. 在仓库 `Settings → Actions → General → Workflow permissions` 选择 **Read and write permissions**。
+3. 运行 `Actions → Update IPTV Playlist → Run workflow`。
+4. `Settings → Pages → Branch` 选择 `gh-pages` 分支的 `/ (root)` 并保存，即可获得自己的 Pages 地址。
 
 > 工作流使用内置 `GITHUB_TOKEN` 推送 `gh-pages` 分支，无需额外配置 Secret。
 

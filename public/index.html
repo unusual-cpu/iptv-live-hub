@@ -30,7 +30,7 @@
 <body>
 <main>
   <h1>IPTV 直播源自动测速</h1>
-  <div class="sub">GitHub Actions 多轮检测 · 通过 ≥3 次才收录 · 按 CCTV 台序排序 · 附 EPG 节目单 · 最后更新（UTC） 2026-12-16 06:30</div>
+  <div class="sub">GitHub Actions 多轮检测 · 通过 ≥3 次才收录 · 按 CCTV 台序排序 · 附 EPG 节目单 · 最后更新（UTC） 2026-12-16 06:34</div>
 
   <div class="cards">
     <div class="card"><b>269</b><span>频道数</span></div>
@@ -50,9 +50,21 @@
   <pre>https://epg.cc.cd/epg.xml</pre>
   <p>主列表头部已写入 <code>x-tvg-url</code> 与 <code>url-tvg</code>，每条频道的 <code>tvg-id</code> 已按 epg.cc.cd 的频道编号映射，播放器可直接加载节目单。</p>
 
-  <h2>订阅地址（可在 TVBox / APTV / DIYP / PotPlayer 等使用）</h2>
-  <pre id="raw-url">https://raw.githubusercontent.com/&lt;owner&gt;/&lt;repo&gt;/gh-pages/playlist.m3u8</pre>
-  <p>把 <code>&lt;owner&gt;/&lt;repo&gt;</code> 换成你的 GitHub 用户名和仓库名即可；若启用了 GitHub Pages，也可以用 <code>https://&lt;owner&gt;.github.io/&lt;repo&gt;/playlist.m3u8</code>。</p>
+  <h2>订阅地址（国内可用镜像）</h2>
+  <p>仓库：<a href="https://github.com/unusual-cpu/iptv-live-hub">github.com/unusual-cpu/iptv-live-hub</a></p>
+  <table>
+    <thead><tr><th>线路</th><th>主列表 subscribe</th></tr></thead>
+    <tbody>
+      <tr><td><b>jsDelivr（国内推荐）</b></td><td><code>https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/playlist.m3u8</code></td></tr>
+      <tr><td><b>gh-proxy 反代</b></td><td><code>https://gh-proxy.com/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8</code></td></tr>
+      <tr><td><b>ghproxy.net 反代</b></td><td><code>https://ghproxy.net/https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8</code></td></tr>
+      <tr><td><b>GitHub Pages</b></td><td><code>https://unusual-cpu.github.io/iptv-live-hub/playlist.m3u8</code></td></tr>
+      <tr><td>GitHub 原始</td><td><code>https://raw.githubusercontent.com/unusual-cpu/iptv-live-hub/gh-pages/playlist.m3u8</code></td></tr>
+    </tbody>
+  </table>
+  <p>精选列表把 <code>playlist.m3u8</code> 换成 <code>cctv-weishi.m3u8</code> 即可，例如：<br>
+  <code>https://cdn.jsdelivr.net/gh/unusual-cpu/iptv-live-hub@gh-pages/cctv-weishi.m3u8</code></p>
+  <p>可在 TVBox / 影视仓 / APTV / DIYP / PotPlayer 等播放器里直接填写上面的链接；EPG 地址：<code>https://epg.cc.cd/epg.xml</code>。</p>
 
   <h2>响应最快 10 个频道（主源）</h2>
   <table>
