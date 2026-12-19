@@ -1,0 +1,265 @@
+{
+  "updated_at": "2026-12-19T15:49:44Z",
+  "rounds": 4,
+  "min_passes": 3,
+  "sources_downloaded": 174,
+  "candidates_total": 43625,
+  "candidates_tested": 30509,
+  "passed_sources": 2287,
+  "channels": 1126,
+  "urls": 1309,
+  "channels_with_backup": 117,
+  "channels_with_two_backups": 66,
+  "channels_with_one_backup": 51,
+  "channels_without_backup": 1009,
+  "epg_url": "http://epg.51zmt.top:8000/e.xml",
+  "epg_matched": 72,
+  "epg_total": 1126,
+  "median_ttfb_ms": 873,
+  "median_kbps": 5017.1,
+  "median_ratio": 5.27,
+  "pass_distribution": {
+    "4": 2236,
+    "3": 64,
+    "2": 40,
+    "1": 61,
+    "0": 28108
+  },
+  "categories": {
+    "央视频道": 30,
+    "卫视频道": 46,
+    "地方频道": 268,
+    "电影频道": 58,
+    "纪录频道": 20,
+    "体育频道": 9,
+    "新闻频道": 40,
+    "少儿频道": 16,
+    "音乐频道": 6,
+    "国际及其他": 102,
+    "其他": 531
+  },
+  "top_fast": [
+    {
+      "name": "浙江卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 10,
+      "kbps": 4894.2,
+      "ratio": 7.0,
+      "backups": 2
+    },
+    {
+      "name": "DWNews",
+      "category": "国际及其他",
+      "ttfb_ms": 19,
+      "kbps": 83886.1,
+      "ratio": 120.0,
+      "backups": 0
+    },
+    {
+      "name": "教科影院",
+      "category": "电影频道",
+      "ttfb_ms": 19,
+      "kbps": 4691.6,
+      "ratio": 8.95,
+      "backups": 0
+    },
+    {
+      "name": "TVBS-Asia",
+      "category": "其他",
+      "ttfb_ms": 20,
+      "kbps": 26546.2,
+      "ratio": 38.01,
+      "backups": 0
+    },
+    {
+      "name": "东森超视",
+      "category": "其他",
+      "ttfb_ms": 22,
+      "kbps": 76260.1,
+      "ratio": 111.22,
+      "backups": 0
+    },
+    {
+      "name": "TVBS亚洲",
+      "category": "其他",
+      "ttfb_ms": 22,
+      "kbps": 66576.3,
+      "ratio": 95.33,
+      "backups": 0
+    },
+    {
+      "name": "台视新闻",
+      "category": "新闻频道",
+      "ttfb_ms": 23,
+      "kbps": 63550.1,
+      "ratio": 91.0,
+      "backups": 0
+    },
+    {
+      "name": "BBCNews",
+      "category": "国际及其他",
+      "ttfb_ms": 25,
+      "kbps": 83886.1,
+      "ratio": 76.8,
+      "backups": 0
+    },
+    {
+      "name": "民生休闲",
+      "category": "地方频道",
+      "ttfb_ms": 26,
+      "kbps": 3647.2,
+      "ratio": 6.96,
+      "backups": 1
+    },
+    {
+      "name": "YahooFinance",
+      "category": "国际及其他",
+      "ttfb_ms": 30,
+      "kbps": 51797.8,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "浙江新闻",
+      "category": "地方频道",
+      "ttfb_ms": 30,
+      "kbps": 4810.0,
+      "ratio": 9.17,
+      "backups": 1
+    },
+    {
+      "name": "NTDTVCanada",
+      "category": "国际及其他",
+      "ttfb_ms": 32,
+      "kbps": 83886.1,
+      "ratio": 214.22,
+      "backups": 0
+    },
+    {
+      "name": "SupremeMasterTV",
+      "category": "其他",
+      "ttfb_ms": 32,
+      "kbps": 83886.1,
+      "ratio": 166.83,
+      "backups": 0
+    },
+    {
+      "name": "WionNews",
+      "category": "国际及其他",
+      "ttfb_ms": 36,
+      "kbps": 4564.0,
+      "ratio": 6.53,
+      "backups": 0
+    },
+    {
+      "name": "亳州农村",
+      "category": "地方频道",
+      "ttfb_ms": 38,
+      "kbps": 44620.3,
+      "ratio": 21.11,
+      "backups": 0
+    },
+    {
+      "name": "NTDTVChina",
+      "category": "国际及其他",
+      "ttfb_ms": 52,
+      "kbps": 83886.1,
+      "ratio": 178.84,
+      "backups": 0
+    },
+    {
+      "name": "NTDTVCanadaWest",
+      "category": "国际及其他",
+      "ttfb_ms": 54,
+      "kbps": 70898.6,
+      "ratio": 198.88,
+      "backups": 0
+    },
+    {
+      "name": "CGTN-العربية",
+      "category": "央视频道",
+      "ttfb_ms": 57,
+      "kbps": 63550.1,
+      "ratio": 90.91,
+      "backups": 0
+    },
+    {
+      "name": "TraceSports",
+      "category": "国际及其他",
+      "ttfb_ms": 58,
+      "kbps": 83886.1,
+      "ratio": 120.0,
+      "backups": 0
+    },
+    {
+      "name": "内蒙古卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 64,
+      "kbps": 41943.0,
+      "ratio": 0.0,
+      "backups": 2
+    }
+  ],
+  "top_speed": [
+    {
+      "name": "狂飙",
+      "kbps": 83886.1,
+      "ttfb_ms": 1026,
+      "backups": 0
+    },
+    {
+      "name": "ComedyTV",
+      "kbps": 83886.1,
+      "ttfb_ms": 171,
+      "backups": 0
+    },
+    {
+      "name": "赵本山宋小宝小品大全",
+      "kbps": 83886.1,
+      "ttfb_ms": 2221,
+      "backups": 0
+    },
+    {
+      "name": "CrimeFlix",
+      "kbps": 83886.1,
+      "ttfb_ms": 97,
+      "backups": 0
+    },
+    {
+      "name": "CWForever",
+      "kbps": 83886.1,
+      "ttfb_ms": 147,
+      "backups": 0
+    },
+    {
+      "name": "CWGold",
+      "kbps": 83886.1,
+      "ttfb_ms": 253,
+      "backups": 0
+    },
+    {
+      "name": "DAAITV",
+      "kbps": 83886.1,
+      "ttfb_ms": 593,
+      "backups": 0
+    },
+    {
+      "name": "娘亲舅大",
+      "kbps": 83886.1,
+      "ttfb_ms": 883,
+      "backups": 0
+    },
+    {
+      "name": "DWNews",
+      "kbps": 83886.1,
+      "ttfb_ms": 19,
+      "backups": 0
+    },
+    {
+      "name": "来呀",
+      "kbps": 83886.1,
+      "ttfb_ms": 1170,
+      "backups": 0
+    }
+  ]
+}

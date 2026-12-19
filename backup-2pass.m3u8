@@ -1,0 +1,27 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml" url-tvg="http://epg.51zmt.top:8000/e.xml"
+# 仅通过 2/4 次，未达标准 · 12 个频道 · 2026-12-19 15:49
+#EXTINF:-1 tvg-id="" tvg-name="浙江留学" tvg-logo="" group-title="地方频道",浙江留学
+http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="固镇新闻" tvg-logo="" group-title="地方频道",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-id="" tvg-name="YichangSanxiaGeneralChannel" tvg-logo="" group-title="地方频道",YichangSanxiaGeneralChannel
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="YichangSanxiaTravel&LifeChannel" tvg-logo="" group-title="地方频道",YichangSanxiaTravel&LifeChannel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="南宁新闻" tvg-logo="" group-title="地方频道",南宁新闻
+https://hls.nntv.cn/nnlive/XWZH_24.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="古县综合" tvg-logo="" group-title="地方频道",古县综合
+https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
+#EXTINF:-1 tvg-id="" tvg-name="鹿鼎记" tvg-logo="" group-title="电影频道",鹿鼎记
+https://live.ottiptv.cc/yy/28265277
+#EXTINF:-1 tvg-id="1684" tvg-name="快乐垂钓" tvg-logo="" group-title="体育频道",快乐垂钓
+http://121.19.134.146:808/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="冷漠不要再说你还爱我" tvg-logo="" group-title="其他",冷漠不要再说你还爱我
+http://antiserver.kuwo.cn/anti.s?rid=MUSIC_911272&response=res&format=mp4&type=convert_url
+#EXTINF:-1 tvg-id="" tvg-name="咪咕全民热练" tvg-logo="" group-title="其他",咪咕全民热练
+http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221226160/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="" tvg-name="成龙系列" tvg-logo="" group-title="其他",成龙系列
+https://live.ottiptv.cc/yy/1354888751
+#EXTINF:-1 tvg-id="" tvg-name="禹城综合" tvg-logo="" group-title="其他",禹城综合
+http://39.134.144.6:8089/PLTV/88888888/224/3221226156/index.m3u8
+
