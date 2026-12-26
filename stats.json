@@ -1,0 +1,265 @@
+{
+  "updated_at": "2026-12-26T02:33:12Z",
+  "rounds": 4,
+  "min_passes": 3,
+  "sources_downloaded": 174,
+  "candidates_total": 43847,
+  "candidates_tested": 30731,
+  "passed_sources": 1805,
+  "channels": 863,
+  "urls": 1038,
+  "channels_with_backup": 112,
+  "channels_with_two_backups": 63,
+  "channels_with_one_backup": 49,
+  "channels_without_backup": 751,
+  "epg_url": "http://epg.51zmt.top:8000/e.xml",
+  "epg_matched": 68,
+  "epg_total": 863,
+  "median_ttfb_ms": 729,
+  "median_kbps": 2949.6,
+  "median_ratio": 2.59,
+  "pass_distribution": {
+    "4": 1757,
+    "3": 59,
+    "2": 79,
+    "1": 111,
+    "0": 28725
+  },
+  "categories": {
+    "央视频道": 28,
+    "卫视频道": 43,
+    "地方频道": 249,
+    "电影频道": 35,
+    "纪录频道": 19,
+    "体育频道": 10,
+    "新闻频道": 13,
+    "少儿频道": 13,
+    "音乐频道": 4,
+    "国际及其他": 101,
+    "其他": 348
+  },
+  "top_fast": [
+    {
+      "name": "CGTN-العربية",
+      "category": "央视频道",
+      "ttfb_ms": 3,
+      "kbps": 83886.1,
+      "ratio": 120.0,
+      "backups": 0
+    },
+    {
+      "name": "亳州农村",
+      "category": "地方频道",
+      "ttfb_ms": 4,
+      "kbps": 83886.1,
+      "ratio": 39.68,
+      "backups": 0
+    },
+    {
+      "name": "祁门综合",
+      "category": "地方频道",
+      "ttfb_ms": 5,
+      "kbps": 83886.1,
+      "ratio": 54.18,
+      "backups": 0
+    },
+    {
+      "name": "CGTN-Español",
+      "category": "央视频道",
+      "ttfb_ms": 6,
+      "kbps": 83886.1,
+      "ratio": 120.0,
+      "backups": 0
+    },
+    {
+      "name": "ViuTV",
+      "category": "其他",
+      "ttfb_ms": 9,
+      "kbps": 41943.0,
+      "ratio": 0.0,
+      "backups": 1
+    },
+    {
+      "name": "浙江卫视",
+      "category": "卫视频道",
+      "ttfb_ms": 10,
+      "kbps": 83886.1,
+      "ratio": 160.0,
+      "backups": 2
+    },
+    {
+      "name": "UniversalMonsters",
+      "category": "国际及其他",
+      "ttfb_ms": 17,
+      "kbps": 76260.1,
+      "ratio": 109.09,
+      "backups": 0
+    },
+    {
+      "name": "ChinaenVivo",
+      "category": "其他",
+      "ttfb_ms": 22,
+      "kbps": 83886.1,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "WionNews",
+      "category": "国际及其他",
+      "ttfb_ms": 25,
+      "kbps": 5706.5,
+      "ratio": 8.16,
+      "backups": 0
+    },
+    {
+      "name": "DWNews",
+      "category": "国际及其他",
+      "ttfb_ms": 28,
+      "kbps": 83886.1,
+      "ratio": 120.0,
+      "backups": 0
+    },
+    {
+      "name": "Reuters",
+      "category": "国际及其他",
+      "ttfb_ms": 29,
+      "kbps": 83886.1,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "ChineMerveille",
+      "category": "其他",
+      "ttfb_ms": 34,
+      "kbps": 83886.1,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "无线新闻",
+      "category": "新闻频道",
+      "ttfb_ms": 43,
+      "kbps": 80659.7,
+      "ratio": 192.31,
+      "backups": 0
+    },
+    {
+      "name": "浙江新闻",
+      "category": "地方频道",
+      "ttfb_ms": 44,
+      "kbps": 5548.0,
+      "ratio": 10.58,
+      "backups": 1
+    },
+    {
+      "name": "浙江国际",
+      "category": "地方频道",
+      "ttfb_ms": 45,
+      "kbps": 4993.2,
+      "ratio": 9.52,
+      "backups": 1
+    },
+    {
+      "name": "教科影院",
+      "category": "电影频道",
+      "ttfb_ms": 46,
+      "kbps": 3246.4,
+      "ratio": 6.19,
+      "backups": 0
+    },
+    {
+      "name": "Close-UpChina",
+      "category": "其他",
+      "ttfb_ms": 51,
+      "kbps": 83886.1,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "民生休闲",
+      "category": "地方频道",
+      "ttfb_ms": 59,
+      "kbps": 5433.0,
+      "ratio": 10.36,
+      "backups": 1
+    },
+    {
+      "name": "东森超视",
+      "category": "其他",
+      "ttfb_ms": 61,
+      "kbps": 13530.0,
+      "ratio": 19.37,
+      "backups": 0
+    },
+    {
+      "name": "CCTV-9",
+      "category": "央视频道",
+      "ttfb_ms": 64,
+      "kbps": 83886.1,
+      "ratio": 200.0,
+      "backups": 2
+    }
+  ],
+  "top_speed": [
+    {
+      "name": "CrimeFlix",
+      "kbps": 83886.1,
+      "ttfb_ms": 456,
+      "backups": 0
+    },
+    {
+      "name": "CNA",
+      "kbps": 83886.1,
+      "ttfb_ms": 240,
+      "backups": 0
+    },
+    {
+      "name": "CNAOriginals亚洲纪实",
+      "kbps": 83886.1,
+      "ttfb_ms": 320,
+      "backups": 0
+    },
+    {
+      "name": "ComedyTV",
+      "kbps": 83886.1,
+      "ttfb_ms": 567,
+      "backups": 0
+    },
+    {
+      "name": "龍華偶像",
+      "kbps": 83886.1,
+      "ttfb_ms": 204,
+      "backups": 0
+    },
+    {
+      "name": "CWGold",
+      "kbps": 83886.1,
+      "ttfb_ms": 377,
+      "backups": 0
+    },
+    {
+      "name": "DWNews",
+      "kbps": 83886.1,
+      "ttfb_ms": 28,
+      "backups": 0
+    },
+    {
+      "name": "DW德国之声英语",
+      "kbps": 83886.1,
+      "ttfb_ms": 700,
+      "backups": 0
+    },
+    {
+      "name": "DW西班牙语",
+      "kbps": 83886.1,
+      "ttfb_ms": 107,
+      "backups": 0
+    },
+    {
+      "name": "ClassicArtsShowcase古典艺术",
+      "kbps": 83886.1,
+      "ttfb_ms": 723,
+      "backups": 0
+    }
+  ]
+}
