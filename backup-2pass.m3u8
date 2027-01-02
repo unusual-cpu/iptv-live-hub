@@ -1,0 +1,393 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml" url-tvg="http://epg.51zmt.top:8000/e.xml"
+# 仅通过 2/4 次，未达标准 · 195 个频道 · 2027-01-02 17:15
+#EXTINF:-1 tvg-id="" tvg-name="荣昌综合频道" tvg-logo="" group-title="地方频道",荣昌综合频道
+http://183.64.181.25:40023/rongchang01.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河北经济" tvg-logo="" group-title="地方频道",河北经济
+http://121.19.134.146:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="河北经济生活" tvg-logo="" group-title="地方频道",河北经济生活
+http://121.19.134.180:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="吉林电视台" tvg-logo="" group-title="地方频道",吉林电视台
+http://stream2.jlntv.cn/jilin1/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="余姚新闻综合" tvg-logo="" group-title="地方频道",余姚新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
+#EXTINF:-1 tvg-id="" tvg-name="嵊泗综合" tvg-logo="" group-title="地方频道",嵊泗综合
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="普陀电视台" tvg-logo="" group-title="地方频道",普陀电视台
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="浙江留学" tvg-logo="" group-title="地方频道",浙江留学
+http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="诸暨新闻综合" tvg-logo="" group-title="地方频道",诸暨新闻综合
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="龙游生活娱乐" tvg-logo="" group-title="地方频道",龙游生活娱乐
+http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="云南娱乐" tvg-logo="" group-title="地方频道",云南娱乐
+https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="上虞新商都" tvg-logo="" group-title="地方频道",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="上虞新闻综合" tvg-logo="" group-title="地方频道",上虞新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="东丰综合" tvg-logo="" group-title="地方频道",东丰综合
+http://stream3.jlntv.cn:80/aac_dfgb/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="" group-title="地方频道",乐至综合
+http://175.155.106.72:89/live1/live1.m3u8?zsicd
+#EXTINF:-1 tvg-id="" tvg-name="任丘综合" tvg-logo="" group-title="地方频道",任丘综合
+https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="保定生活健康" tvg-logo="" group-title="地方频道",保定生活健康
+http://121.19.134.180:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="兰溪新闻综合" tvg-logo="" group-title="地方频道",兰溪新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嵊州新闻综合" tvg-logo="" group-title="地方频道",嵊州新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="平湖新闻综合" tvg-logo="" group-title="地方频道",平湖新闻综合
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="庆元新闻综合" tvg-logo="" group-title="地方频道",庆元新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
+#EXTINF:-1 tvg-id="" tvg-name="开化新闻综合" tvg-logo="" group-title="地方频道",开化新闻综合
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="文成新闻综合" tvg-logo="" group-title="地方频道",文成新闻综合
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新昌生活" tvg-logo="" group-title="地方频道",新昌生活
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新闻综合" tvg-logo="" group-title="地方频道",新闻综合
+https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="永嘉新闻综合" tvg-logo="" group-title="地方频道",永嘉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="滨海新闻综合" tvg-logo="" group-title="地方频道",滨海新闻综合
+http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="石家庄新闻" tvg-logo="" group-title="地方频道",石家庄新闻
+http://121.19.134.146:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="长春电视台" tvg-logo="" group-title="地方频道",长春电视台
+http://stream2.jlntv.cn/jlcc/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="YY果国际电影频道" tvg-logo="" group-title="电影频道",YY果国际电影频道
+https://live.ottiptv.cc/yy/1382627144
+#EXTINF:-1 tvg-id="" tvg-name="上虞文化影院" tvg-logo="" group-title="电影频道",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东阳影视生活" tvg-logo="" group-title="电影频道",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="史诗级科幻电影阿凡达" tvg-logo="" group-title="电影频道",史诗级科幻电影阿凡达
+https://live.ottiptv.cc/yy/1382735577
+#EXTINF:-1 tvg-id="" tvg-name="恐怖电影" tvg-logo="" group-title="电影频道",恐怖电影
+https://live.ottiptv.cc/yy/24066336
+#EXTINF:-1 tvg-id="" tvg-name="搞笑电影" tvg-logo="" group-title="电影频道",搞笑电影
+https://live.ottiptv.cc/yy/38670875
+#EXTINF:-1 tvg-id="" tvg-name="林正英经典电影" tvg-logo="" group-title="电影频道",林正英经典电影
+https://live.ottiptv.cc/yy/34229877
+#EXTINF:-1 tvg-id="" tvg-name="热血抗日电影" tvg-logo="" group-title="电影频道",热血抗日电影
+https://live.ottiptv.cc/yy/1382749907
+#EXTINF:-1 tvg-id="" tvg-name="珍珠港电影" tvg-logo="" group-title="电影频道",珍珠港电影
+https://live.ottiptv.cc/yy/1354936234
+#EXTINF:-1 tvg-id="" tvg-name="四海垂钓" tvg-logo="" group-title="体育频道",四海垂钓
+http://121.19.134.146:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="韩国EBS少儿" tvg-logo="" group-title="少儿频道",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="《东北小品》" tvg-logo="" group-title="其他",《东北小品》
+https://live.ottiptv.cc/yy/29600150
+#EXTINF:-1 tvg-id="" tvg-name="《妻子的浪漫旅行2026》精彩花絮" tvg-logo="" group-title="其他",《妻子的浪漫旅行2026》精彩花絮
+https://live.ottiptv.cc/yy/1354808044
+#EXTINF:-1 tvg-id="" tvg-name="《石敢当》六耳猕猴" tvg-logo="" group-title="其他",《石敢当》六耳猕猴
+https://live.ottiptv.cc/yy/1394156613
+#EXTINF:-1 tvg-id="" tvg-name="24H唐朝诡实录" tvg-logo="" group-title="其他",24H唐朝诡实录
+https://live.ottiptv.cc/yy/1353913646
+#EXTINF:-1 tvg-id="" tvg-name="24小时循环播电视剧" tvg-logo="" group-title="其他",24小时循环播电视剧
+https://live.ottiptv.cc/yy/53320802
+#EXTINF:-1 tvg-id="" tvg-name="360°环绕音效" tvg-logo="" group-title="其他",360°环绕音效
+https://live.ottiptv.cc/yy/1382874523
+#EXTINF:-1 tvg-id="" tvg-name="AstroAEC" tvg-logo="" group-title="其他",AstroAEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-id="" tvg-name="BILLBURR暴躁经典重现" tvg-logo="" group-title="其他",BILLBURR暴躁经典重现
+https://live.ottiptv.cc/yy/1382736917
+#EXTINF:-1 tvg-id="" tvg-name="SIMONAMSTELL：躺平哲学" tvg-logo="" group-title="其他",SIMONAMSTELL：躺平哲学
+https://live.ottiptv.cc/yy/1382749951
+#EXTINF:-1 tvg-id="" tvg-name="TVBPlus" tvg-logo="" group-title="其他",TVBPlus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="" tvg-name="乐乐陪看" tvg-logo="" group-title="其他",乐乐陪看
+https://live.ottiptv.cc/yy/1352946111
+#EXTINF:-1 tvg-id="" tvg-name="乔·科伊席卷西雅图" tvg-logo="" group-title="其他",乔·科伊席卷西雅图
+https://live.ottiptv.cc/yy/1382749911
+#EXTINF:-1 tvg-id="" tvg-name="乔·科伊热辣开麦" tvg-logo="" group-title="其他",乔·科伊热辣开麦
+https://live.ottiptv.cc/yy/1382735625
+#EXTINF:-1 tvg-id="" tvg-name="了不起的萝莉小玲" tvg-logo="" group-title="其他",了不起的萝莉小玲
+https://live.ottiptv.cc/yy/1382736799
+#EXTINF:-1 tvg-id="" tvg-name="亚洲笑星征服美国" tvg-logo="" group-title="其他",亚洲笑星征服美国
+https://live.ottiptv.cc/yy/1382736920
+#EXTINF:-1 tvg-id="" tvg-name="人生必看的科幻片" tvg-logo="" group-title="其他",人生必看的科幻片
+https://live.ottiptv.cc/yy/1382745114
+#EXTINF:-1 tvg-id="" tvg-name="从溺水到冠军，热血泳坛励志传奇" tvg-logo="" group-title="其他",从溺水到冠军，热血泳坛励志传奇
+https://live.ottiptv.cc/yy/1382736723
+#EXTINF:-1 tvg-id="" tvg-name="体验另一种生活！" tvg-logo="" group-title="其他",体验另一种生活！
+https://live.ottiptv.cc/yy/1354936229
+#EXTINF:-1 tvg-id="" tvg-name="侏罗纪复活战" tvg-logo="" group-title="其他",侏罗纪复活战
+https://live.ottiptv.cc/yy/1354930945
+#EXTINF:-1 tvg-id="" tvg-name="俺娘田小草" tvg-logo="" group-title="其他",俺娘田小草
+https://live.ottiptv.cc/yy/1382741638
+#EXTINF:-1 tvg-id="" tvg-name="傲娇千金惹人醉" tvg-logo="" group-title="其他",傲娇千金惹人醉
+https://live.ottiptv.cc/yy/1382851602
+#EXTINF:-1 tvg-id="" tvg-name="公主嫁到" tvg-logo="" group-title="其他",公主嫁到
+https://live.ottiptv.cc/yy/1382736915
+#EXTINF:-1 tvg-id="" tvg-name="冰峰惊魂夜" tvg-logo="" group-title="其他",冰峰惊魂夜
+https://live.ottiptv.cc/yy/1354936136
+#EXTINF:-1 tvg-id="" tvg-name="刑事侦缉档案I" tvg-logo="" group-title="其他",刑事侦缉档案I
+https://live.ottiptv.cc/yy/1382851585
+#EXTINF:-1 tvg-id="" tvg-name="华子系列" tvg-logo="" group-title="其他",华子系列
+https://live.ottiptv.cc/yy/1354888726
+#EXTINF:-1 tvg-id="" tvg-name="古装剧" tvg-logo="" group-title="其他",古装剧
+https://live.ottiptv.cc/yy/1356158015
+#EXTINF:-1 tvg-id="" tvg-name="周星星系列" tvg-logo="" group-title="其他",周星星系列
+https://live.ottiptv.cc/yy/1354888671
+#EXTINF:-1 tvg-id="" tvg-name="唐门双雄战神犼" tvg-logo="" group-title="其他",唐门双雄战神犼
+https://live.ottiptv.cc/yy/1382736897
+#EXTINF:-1 tvg-id="" tvg-name="嗜血巨狼突袭人类" tvg-logo="" group-title="其他",嗜血巨狼突袭人类
+https://live.ottiptv.cc/yy/1382735560
+#EXTINF:-1 tvg-id="" tvg-name="回家的诱惑" tvg-logo="" group-title="其他",回家的诱惑
+https://live.ottiptv.cc/yy/1354658043
+#EXTINF:-1 tvg-id="" tvg-name="国内高分悬疑剧风筝" tvg-logo="" group-title="其他",国内高分悬疑剧风筝
+https://live.ottiptv.cc/yy/1354931585
+#EXTINF:-1 tvg-id="" tvg-name="国外高分大片" tvg-logo="" group-title="其他",国外高分大片
+https://live.ottiptv.cc/yy/1382736867
+#EXTINF:-1 tvg-id="" tvg-name="国漫动漫" tvg-logo="" group-title="其他",国漫动漫
+https://live.ottiptv.cc/yy/1354768828
+#EXTINF:-1 tvg-id="" tvg-name="地下交通站" tvg-logo="" group-title="其他",地下交通站
+https://live.ottiptv.cc/yy/1382736795
+#EXTINF:-1 tvg-id="" tvg-name="外国科幻大片" tvg-logo="" group-title="其他",外国科幻大片
+https://live.ottiptv.cc/yy/1382747628
+#EXTINF:-1 tvg-id="" tvg-name="大染坊" tvg-logo="" group-title="其他",大染坊
+https://live.ottiptv.cc/yy/1353215589
+#EXTINF:-1 tvg-id="" tvg-name="大江大河2高分影视推荐" tvg-logo="" group-title="其他",大江大河2高分影视推荐
+https://live.ottiptv.cc/yy/1382736797
+#EXTINF:-1 tvg-id="" tvg-name="大江大河高分影视推荐" tvg-logo="" group-title="其他",大江大河高分影视推荐
+https://live.ottiptv.cc/yy/1382736806
+#EXTINF:-1 tvg-id="" tvg-name="大闹三界奇幻冒险" tvg-logo="" group-title="其他",大闹三界奇幻冒险
+https://live.ottiptv.cc/yy/1382736804
+#EXTINF:-1 tvg-id="" tvg-name="天师驱魔令" tvg-logo="" group-title="其他",天师驱魔令
+https://live.ottiptv.cc/yy/1354926643
+#EXTINF:-1 tvg-id="" tvg-name="天映频道" tvg-logo="" group-title="其他",天映频道
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1 tvg-id="" tvg-name="太空异种惊魂" tvg-logo="" group-title="其他",太空异种惊魂
+https://live.ottiptv.cc/yy/1382745094
+#EXTINF:-1 tvg-id="" tvg-name="妖神记之黑狱篇" tvg-logo="" group-title="其他",妖神记之黑狱篇
+https://live.ottiptv.cc/yy/1382745173
+#EXTINF:-1 tvg-id="" tvg-name="宇宙护卫队-国漫" tvg-logo="" group-title="其他",宇宙护卫队-国漫
+https://live.ottiptv.cc/yy/1382736837
+#EXTINF:-1 tvg-id="" tvg-name="守护千年雄关" tvg-logo="" group-title="其他",守护千年雄关
+https://live.ottiptv.cc/yy/1354936228
+#EXTINF:-1 tvg-id="" tvg-name="宋小宝春晚小品合集" tvg-logo="" group-title="其他",宋小宝春晚小品合集
+https://live.ottiptv.cc/yy/1382736866
+#EXTINF:-1 tvg-id="" tvg-name="宝莲灯前传" tvg-logo="" group-title="其他",宝莲灯前传
+https://live.ottiptv.cc/yy/1354931631
+#EXTINF:-1 tvg-id="" tvg-name="小甜甜闯关东" tvg-logo="" group-title="其他",小甜甜闯关东
+https://live.ottiptv.cc/yy/1354689861
+#EXTINF:-1 tvg-id="" tvg-name="少年包青天" tvg-logo="" group-title="其他",少年包青天
+https://live.ottiptv.cc/yy/1356043677
+#EXTINF:-1 tvg-id="" tvg-name="少年歌行~暗河传~" tvg-logo="" group-title="其他",少年歌行~暗河传~
+https://live.ottiptv.cc/yy/29067083
+#EXTINF:-1 tvg-id="" tvg-name="就是要疯狂" tvg-logo="" group-title="其他",就是要疯狂
+https://live.ottiptv.cc/yy/1354936145
+#EXTINF:-1 tvg-id="" tvg-name="峡谷乱不乱，鱼宝说了算" tvg-logo="" group-title="其他",峡谷乱不乱，鱼宝说了算
+https://live.ottiptv.cc/yy/1354076248
+#EXTINF:-1 tvg-id="" tvg-name="巨蛛嗜血狂" tvg-logo="" group-title="其他",巨蛛嗜血狂
+https://live.ottiptv.cc/yy/1354930903
+#EXTINF:-1 tvg-id="" tvg-name="巩汉林春晚小品合集" tvg-logo="" group-title="其他",巩汉林春晚小品合集
+https://live.ottiptv.cc/yy/1354889035
+#EXTINF:-1 tvg-id="" tvg-name="开放麦现场惊现认亲" tvg-logo="" group-title="其他",开放麦现场惊现认亲
+https://live.ottiptv.cc/yy/1354936181
+#EXTINF:-1 tvg-id="" tvg-name="异类入侵高能反转" tvg-logo="" group-title="其他",异类入侵高能反转
+https://live.ottiptv.cc/yy/1354936217
+#EXTINF:-1 tvg-id="" tvg-name="弹幕天团下饭神剧" tvg-logo="" group-title="其他",弹幕天团下饭神剧
+https://live.ottiptv.cc/yy/23512910
+#EXTINF:-1 tvg-id="" tvg-name="心动信号甜蜜发酵" tvg-logo="" group-title="其他",心动信号甜蜜发酵
+https://live.ottiptv.cc/yy/1382736819
+#EXTINF:-1 tvg-id="" tvg-name="我的父亲我的兵" tvg-logo="" group-title="其他",我的父亲我的兵
+https://live.ottiptv.cc/yy/1353413714
+#EXTINF:-1 tvg-id="" tvg-name="战争与女性" tvg-logo="" group-title="其他",战争与女性
+https://live.ottiptv.cc/yy/1382745179
+#EXTINF:-1 tvg-id="" tvg-name="戴夫吐槽晕头转向的时代" tvg-logo="" group-title="其他",戴夫吐槽晕头转向的时代
+https://live.ottiptv.cc/yy/1382736869
+#EXTINF:-1 tvg-id="" tvg-name="打破第四面墙" tvg-logo="" group-title="其他",打破第四面墙
+https://live.ottiptv.cc/yy/1382745090
+#EXTINF:-1 tvg-id="" tvg-name="抹茶少女" tvg-logo="" group-title="其他",抹茶少女
+https://live.ottiptv.cc/yy/1382737888
+#EXTINF:-1 tvg-id="" tvg-name="探案！探案！" tvg-logo="" group-title="其他",探案！探案！
+https://live.ottiptv.cc/yy/1382829413
+#EXTINF:-1 tvg-id="" tvg-name="揭秘！经典传奇背后的未解之谜" tvg-logo="" group-title="其他",揭秘！经典传奇背后的未解之谜
+https://live.ottiptv.cc/yy/1382736912
+#EXTINF:-1 tvg-id="" tvg-name="搬山道人之落天荒" tvg-logo="" group-title="其他",搬山道人之落天荒
+https://live.ottiptv.cc/yy/1382736916
+#EXTINF:-1 tvg-id="" tvg-name="新世界" tvg-logo="" group-title="其他",新世界
+https://live.ottiptv.cc/yy/1382736850
+#EXTINF:-1 tvg-id="" tvg-name="新主播，求照顾" tvg-logo="" group-title="其他",新主播，求照顾
+https://live.ottiptv.cc/yy/1382690406
+#EXTINF:-1 tvg-id="" tvg-name="新主播求关注和支持" tvg-logo="" group-title="其他",新主播求关注和支持
+https://live.ottiptv.cc/yy/1353454489
+#EXTINF:-1 tvg-id="" tvg-name="新木乃伊：古埃及公主复活的灾难对决" tvg-logo="" group-title="其他",新木乃伊：古埃及公主复活的灾难对决
+https://live.ottiptv.cc/yy/1354936169
+#EXTINF:-1 tvg-id="" tvg-name="新白娘子4K观看" tvg-logo="" group-title="其他",新白娘子4K观看
+https://live.ottiptv.cc/yy/1508961855
+#EXTINF:-1 tvg-id="" tvg-name="施公奇案2欧阳震华" tvg-logo="" group-title="其他",施公奇案2欧阳震华
+https://live.ottiptv.cc/yy/1382736824
+#EXTINF:-1 tvg-id="" tvg-name="日版" tvg-logo="" group-title="其他",日版
+https://live.ottiptv.cc/yy/1382851457
+#EXTINF:-1 tvg-id="" tvg-name="时代剧，黄土高天" tvg-logo="" group-title="其他",时代剧，黄土高天
+https://live.ottiptv.cc/yy/1414864180
+#EXTINF:-1 tvg-id="" tvg-name="旺达·塞克丝：怼遍全场" tvg-logo="" group-title="其他",旺达·塞克丝：怼遍全场
+https://live.ottiptv.cc/yy/1354936221
+#EXTINF:-1 tvg-id="" tvg-name="昕儿正在直播" tvg-logo="" group-title="其他",昕儿正在直播
+https://live.ottiptv.cc/yy/1353852605
+#EXTINF:-1 tvg-id="" tvg-name="暗恋成真青春纯爱" tvg-logo="" group-title="其他",暗恋成真青春纯爱
+https://live.ottiptv.cc/yy/1382736817
+#EXTINF:-1 tvg-id="" tvg-name="本山快乐营1" tvg-logo="" group-title="其他",本山快乐营1
+https://live.ottiptv.cc/yy/1354936209
+#EXTINF:-1 tvg-id="" tvg-name="本山选谁上喜剧人选拔" tvg-logo="" group-title="其他",本山选谁上喜剧人选拔
+https://live.ottiptv.cc/yy/1382749878
+#EXTINF:-1 tvg-id="" tvg-name="杀机四伏" tvg-logo="" group-title="其他",杀机四伏
+https://live.ottiptv.cc/yy/1354936195
+#EXTINF:-1 tvg-id="" tvg-name="来看修牛蹄" tvg-logo="" group-title="其他",来看修牛蹄
+https://live.ottiptv.cc/yy/1382749887
+#EXTINF:-1 tvg-id="" tvg-name="来自星星的你" tvg-logo="" group-title="其他",来自星星的你
+https://live.ottiptv.cc/yy/1354930976
+#EXTINF:-1 tvg-id="" tvg-name="林正英经典" tvg-logo="" group-title="其他",林正英经典
+https://live.ottiptv.cc/yy/1351505899
+#EXTINF:-1 tvg-id="" tvg-name="梦涵正在直播" tvg-logo="" group-title="其他",梦涵正在直播
+https://live.ottiptv.cc/yy/1352475619
+#EXTINF:-1 tvg-id="" tvg-name="武林外传" tvg-logo="" group-title="其他",武林外传
+https://live.ottiptv.cc/yy/1355344777
+#EXTINF:-1 tvg-id="" tvg-name="毒力觉醒的异能逆袭狂潮" tvg-logo="" group-title="其他",毒力觉醒的异能逆袭狂潮
+https://live.ottiptv.cc/yy/1354926735
+#EXTINF:-1 tvg-id="" tvg-name="永远的经典系列" tvg-logo="" group-title="其他",永远的经典系列
+https://live.ottiptv.cc/yy/1354930204
+#EXTINF:-1 tvg-id="" tvg-name="没大哥求VP" tvg-logo="" group-title="其他",没大哥求VP
+https://live.ottiptv.cc/yy/1351537467
+#EXTINF:-1 tvg-id="" tvg-name="济公" tvg-logo="" group-title="其他",济公
+https://live.ottiptv.cc/yy/1355265814
+#EXTINF:-1 tvg-id="" tvg-name="深海巨兽惊现，渔民与神秘生物的生存博弈" tvg-logo="" group-title="其他",深海巨兽惊现，渔民与神秘生物的生存博弈
+https://live.ottiptv.cc/yy/1382745111
+#EXTINF:-1 tvg-id="" tvg-name="港剧警犬巴打" tvg-logo="" group-title="其他",港剧警犬巴打
+https://live.ottiptv.cc/yy/1354932397
+#EXTINF:-1 tvg-id="" tvg-name="炊事班的故事" tvg-logo="" group-title="其他",炊事班的故事
+https://live.ottiptv.cc/yy/1382749901
+#EXTINF:-1 tvg-id="" tvg-name="热血少年上线，《长歌行》开播" tvg-logo="" group-title="其他",热血少年上线，《长歌行》开播
+https://live.ottiptv.cc/yy/1382736802
+#EXTINF:-1 tvg-id="" tvg-name="熊出没之探险日记森林探险记" tvg-logo="" group-title="其他",熊出没之探险日记森林探险记
+https://live.ottiptv.cc/yy/1382745122
+#EXTINF:-1 tvg-id="" tvg-name="狂飙" tvg-logo="" group-title="其他",狂飙
+https://live.metshop.top/yy/1355142167
+#EXTINF:-1 tvg-id="" tvg-name="狼爸硬核带娃" tvg-logo="" group-title="其他",狼爸硬核带娃
+https://live.ottiptv.cc/yy/1382735627
+#EXTINF:-1 tvg-id="" tvg-name="猛男必进来放松啦" tvg-logo="" group-title="其他",猛男必进来放松啦
+https://live.ottiptv.cc/yy/1382720905
+#EXTINF:-1 tvg-id="" tvg-name="王牌保镖在此" tvg-logo="" group-title="其他",王牌保镖在此
+https://live.ottiptv.cc/yy/1382749913
+#EXTINF:-1 tvg-id="" tvg-name="甜甜的恋爱这狗粮我吃了" tvg-logo="" group-title="其他",甜甜的恋爱这狗粮我吃了
+https://live.ottiptv.cc/yy/1354932438
+#EXTINF:-1 tvg-id="" tvg-name="田园生活" tvg-logo="" group-title="其他",田园生活
+https://live.ottiptv.cc/yy/1382736898
+#EXTINF:-1 tvg-id="" tvg-name="留学澳大利亚的蓝翔梗王" tvg-logo="" group-title="其他",留学澳大利亚的蓝翔梗王
+https://live.ottiptv.cc/yy/1354932441
+#EXTINF:-1 tvg-id="" tvg-name="疯狂动漫正在直播" tvg-logo="" group-title="其他",疯狂动漫正在直播
+https://live.ottiptv.cc/yy/1353937086
+#EXTINF:-1 tvg-id="" tvg-name="百家讲坛红楼梦篇" tvg-logo="" group-title="其他",百家讲坛红楼梦篇
+https://live.ottiptv.cc/yy/1382741639
+#EXTINF:-1 tvg-id="" tvg-name="真实案件系列" tvg-logo="" group-title="其他",真实案件系列
+https://live.ottiptv.cc/yy/1382671124
+#EXTINF:-1 tvg-id="" tvg-name="真心想让你幸福" tvg-logo="" group-title="其他",真心想让你幸福
+https://live.ottiptv.cc/yy/1382736876
+#EXTINF:-1 tvg-id="" tvg-name="知否知否" tvg-logo="" group-title="其他",知否知否
+https://live.metshop.top/yy/21881901
+#EXTINF:-1 tvg-id="" tvg-name="知否知否应是绿肥红瘦" tvg-logo="" group-title="其他",知否知否应是绿肥红瘦
+https://live.ottiptv.cc/yy/21881901
+#EXTINF:-1 tvg-id="" tvg-name="硬核使命" tvg-logo="" group-title="其他",硬核使命
+https://live.ottiptv.cc/yy/1354936122
+#EXTINF:-1 tvg-id="" tvg-name="硬汉搭档扫黑，致命武器2" tvg-logo="" group-title="其他",硬汉搭档扫黑，致命武器2
+https://live.ottiptv.cc/yy/1382736865
+#EXTINF:-1 tvg-id="" tvg-name="神医喜来乐" tvg-logo="" group-title="其他",神医喜来乐
+https://live.ottiptv.cc/yy/1382714119
+#EXTINF:-1 tvg-id="" tvg-name="神厨小福贵" tvg-logo="" group-title="其他",神厨小福贵
+https://live.ottiptv.cc/yy/1382736860
+#EXTINF:-1 tvg-id="" tvg-name="神秘来客闯入" tvg-logo="" group-title="其他",神秘来客闯入
+https://live.ottiptv.cc/yy/1382736820
+#EXTINF:-1 tvg-id="" tvg-name="穿越时空的爱恋" tvg-logo="" group-title="其他",穿越时空的爱恋
+https://live.ottiptv.cc/yy/1382735567
+#EXTINF:-1 tvg-id="" tvg-name="笑傲江湖电视剧" tvg-logo="" group-title="其他",笑傲江湖电视剧
+https://live.ottiptv.cc/yy/1354936128
+#EXTINF:-1 tvg-id="" tvg-name="笑果伴酒，快乐中秋" tvg-logo="" group-title="其他",笑果伴酒，快乐中秋
+https://live.ottiptv.cc/yy/1382745092
+#EXTINF:-1 tvg-id="" tvg-name="第8号当铺" tvg-logo="" group-title="其他",第8号当铺
+https://live.ottiptv.cc/yy/1382736905
+#EXTINF:-1 tvg-id="" tvg-name="精彩动漫" tvg-logo="" group-title="其他",精彩动漫
+https://live.ottiptv.cc/yy/1420843376
+#EXTINF:-1 tvg-id="" tvg-name="纪晓岚" tvg-logo="" group-title="其他",纪晓岚
+https://live.ottiptv.cc/yy/1354143978
+#EXTINF:-1 tvg-id="" tvg-name="经典抗战剧" tvg-logo="" group-title="其他",经典抗战剧
+https://live.ottiptv.cc/yy/1354555195
+#EXTINF:-1 tvg-id="" tvg-name="经典港片动作搞笑" tvg-logo="" group-title="其他",经典港片动作搞笑
+https://live.ottiptv.cc/yy/1459869766
+#EXTINF:-1 tvg-id="" tvg-name="经典鬼片3000部" tvg-logo="" group-title="其他",经典鬼片3000部
+https://live.ottiptv.cc/yy/29460894
+#EXTINF:-1 tvg-id="" tvg-name="美国队长史蒂夫" tvg-logo="" group-title="其他",美国队长史蒂夫
+https://live.ottiptv.cc/yy/1382736813
+#EXTINF:-1 tvg-id="" tvg-name="美女保镖出击！" tvg-logo="" group-title="其他",美女保镖出击！
+https://live.ottiptv.cc/yy/1354936231
+#EXTINF:-1 tvg-id="" tvg-name="美好的意外治愈邂逅" tvg-logo="" group-title="其他",美好的意外治愈邂逅
+https://live.ottiptv.cc/yy/1382828766
+#EXTINF:-1 tvg-id="" tvg-name="能耐大了第1季" tvg-logo="" group-title="其他",能耐大了第1季
+https://live.ottiptv.cc/yy/1354930195
+#EXTINF:-1 tvg-id="" tvg-name="致命蜂群来袭" tvg-logo="" group-title="其他",致命蜂群来袭
+https://live.ottiptv.cc/yy/1382736896
+#EXTINF:-1 tvg-id="" tvg-name="舌尖上的中国第2季" tvg-logo="" group-title="其他",舌尖上的中国第2季
+https://live.ottiptv.cc/yy/1354930943
+#EXTINF:-1 tvg-id="" tvg-name="舌尖上的中国第一季" tvg-logo="" group-title="其他",舌尖上的中国第一季
+https://live.ottiptv.cc/yy/1354930952
+#EXTINF:-1 tvg-id="" tvg-name="花木兰巾帼英雄" tvg-logo="" group-title="其他",花木兰巾帼英雄
+https://live.ottiptv.cc/yy/1354926622
+#EXTINF:-1 tvg-id="" tvg-name="苍狼特战突击" tvg-logo="" group-title="其他",苍狼特战突击
+https://live.ottiptv.cc/yy/1382736849
+#EXTINF:-1 tvg-id="" tvg-name="英伦特工智斗谍影" tvg-logo="" group-title="其他",英伦特工智斗谍影
+https://live.ottiptv.cc/yy/1382736841
+#EXTINF:-1 tvg-id="" tvg-name="茅山天师降魔" tvg-logo="" group-title="其他",茅山天师降魔
+https://live.ottiptv.cc/yy/1354889042
+#EXTINF:-1 tvg-id="" tvg-name="萌妹特攻队爆笑出击" tvg-logo="" group-title="其他",萌妹特攻队爆笑出击
+https://live.ottiptv.cc/yy/1354930971
+#EXTINF:-1 tvg-id="" tvg-name="蔡明春晚小品" tvg-logo="" group-title="其他",蔡明春晚小品
+https://live.ottiptv.cc/yy/1354936177
+#EXTINF:-1 tvg-id="" tvg-name="许光汉主演喜剧大片" tvg-logo="" group-title="其他",许光汉主演喜剧大片
+https://live.ottiptv.cc/yy/1382736825
+#EXTINF:-1 tvg-id="" tvg-name="赛道争锋！" tvg-logo="" group-title="其他",赛道争锋！
+https://live.ottiptv.cc/yy/1382736853
+#EXTINF:-1 tvg-id="" tvg-name="赵本山《版》" tvg-logo="" group-title="其他",赵本山《版》
+https://live.ottiptv.cc/yy/1382683959
+#EXTINF:-1 tvg-id="" tvg-name="赵牡丹，辛辣开麦" tvg-logo="" group-title="其他",赵牡丹，辛辣开麦
+https://live.ottiptv.cc/yy/1382736893
+#EXTINF:-1 tvg-id="" tvg-name="辣警狂花2" tvg-logo="" group-title="其他",辣警狂花2
+https://live.ottiptv.cc/yy/1382745110
+#EXTINF:-1 tvg-id="" tvg-name="还原英雄最后的壮烈！" tvg-logo="" group-title="其他",还原英雄最后的壮烈！
+https://live.ottiptv.cc/yy/1354930984
+#EXTINF:-1 tvg-id="" tvg-name="追踪神秘狐影" tvg-logo="" group-title="其他",追踪神秘狐影
+https://live.ottiptv.cc/yy/1382749953
+#EXTINF:-1 tvg-id="" tvg-name="通化电视台" tvg-logo="" group-title="其他",通化电视台
+http://stream2.jlntv.cn/tonghua1/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金庸武侠天龙八部" tvg-logo="" group-title="其他",金庸武侠天龙八部
+https://live.ottiptv.cc/yy/1352300646
+#EXTINF:-1 tvg-id="" tvg-name="金牌喜剧班" tvg-logo="" group-title="其他",金牌喜剧班
+https://live.ottiptv.cc/yy/1354889009
+#EXTINF:-1 tvg-id="" tvg-name="铁血拍档：并肩破局的燃魂对决" tvg-logo="" group-title="其他",铁血拍档：并肩破局的燃魂对决
+https://live.ottiptv.cc/yy/1382736884
+#EXTINF:-1 tvg-id="" tvg-name="闲暇观看综艺" tvg-logo="" group-title="其他",闲暇观看综艺
+https://live.ottiptv.cc/yy/1354932379
+#EXTINF:-1 tvg-id="" tvg-name="雍正王朝" tvg-logo="" group-title="其他",雍正王朝
+https://live.ottiptv.cc/yy/1356043620
+#EXTINF:-1 tvg-id="" tvg-name="雪中悍刀行" tvg-logo="" group-title="其他",雪中悍刀行
+https://live.ottiptv.cc/yy/1382660835
+#EXTINF:-1 tvg-id="" tvg-name="非典型恋爱" tvg-logo="" group-title="其他",非典型恋爱
+https://live.ottiptv.cc/yy/1354936157
+#EXTINF:-1 tvg-id="" tvg-name="颠覆秩序的声浪狂潮" tvg-logo="" group-title="其他",颠覆秩序的声浪狂潮
+https://live.ottiptv.cc/yy/1354932426
+#EXTINF:-1 tvg-id="" tvg-name="香港院线大片最新" tvg-logo="" group-title="其他",香港院线大片最新
+https://live.ottiptv.cc/yy/1354936242
+#EXTINF:-1 tvg-id="" tvg-name="高分动作片——创可贴" tvg-logo="" group-title="其他",高分动作片——创可贴
+https://live.ottiptv.cc/yy/1382735568
+#EXTINF:-1 tvg-id="" tvg-name="高能博弈—大事件" tvg-logo="" group-title="其他",高能博弈—大事件
+https://live.ottiptv.cc/yy/1382749898
+#EXTINF:-1 tvg-id="" tvg-name="鬼经典老片" tvg-logo="" group-title="其他",鬼经典老片
+https://live.ottiptv.cc/yy/1463783198
+#EXTINF:-1 tvg-id="" tvg-name="鹿鼎记全集" tvg-logo="" group-title="其他",鹿鼎记全集
+https://live.ottiptv.cc/yy/1382704650
+

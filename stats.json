@@ -1,0 +1,265 @@
+{
+  "updated_at": "2027-01-02T17:15:27Z",
+  "rounds": 4,
+  "min_passes": 3,
+  "sources_downloaded": 174,
+  "candidates_total": 43617,
+  "candidates_tested": 30509,
+  "passed_sources": 2007,
+  "channels": 977,
+  "urls": 1155,
+  "channels_with_backup": 114,
+  "channels_with_two_backups": 64,
+  "channels_with_one_backup": 50,
+  "channels_without_backup": 863,
+  "epg_url": "http://epg.51zmt.top:8000/e.xml",
+  "epg_matched": 71,
+  "epg_total": 977,
+  "median_ttfb_ms": 1027,
+  "median_kbps": 4549.1,
+  "median_ratio": 5.39,
+  "pass_distribution": {
+    "4": 1980,
+    "3": 39,
+    "2": 255,
+    "1": 131,
+    "0": 28104
+  },
+  "categories": {
+    "央视频道": 30,
+    "卫视频道": 47,
+    "地方频道": 252,
+    "电影频道": 44,
+    "纪录频道": 19,
+    "体育频道": 11,
+    "新闻频道": 41,
+    "少儿频道": 15,
+    "音乐频道": 6,
+    "国际及其他": 106,
+    "其他": 406
+  },
+  "top_fast": [
+    {
+      "name": "GuangdongTVAmerica",
+      "category": "国际及其他",
+      "ttfb_ms": 33,
+      "kbps": 35246.3,
+      "ratio": 33.61,
+      "backups": 0
+    },
+    {
+      "name": "浙江国际",
+      "category": "地方频道",
+      "ttfb_ms": 39,
+      "kbps": 4604.1,
+      "ratio": 8.78,
+      "backups": 1
+    },
+    {
+      "name": "非凡新闻",
+      "category": "新闻频道",
+      "ttfb_ms": 44,
+      "kbps": 25890.8,
+      "ratio": 0.0,
+      "backups": 0
+    },
+    {
+      "name": "WCETVDigitalChannel31.8",
+      "category": "国际及其他",
+      "ttfb_ms": 46,
+      "kbps": 34952.5,
+      "ratio": 33.33,
+      "backups": 0
+    },
+    {
+      "name": "CGTN-纪录",
+      "category": "央视频道",
+      "ttfb_ms": 54,
+      "kbps": 36157.8,
+      "ratio": 34.48,
+      "backups": 2
+    },
+    {
+      "name": "中视菁采",
+      "category": "其他",
+      "ttfb_ms": 57,
+      "kbps": 23831.3,
+      "ratio": 0.0,
+      "backups": 0
+    },
+    {
+      "name": "CCTV-9",
+      "category": "央视频道",
+      "ttfb_ms": 61,
+      "kbps": 83886.1,
+      "ratio": 200.0,
+      "backups": 2
+    },
+    {
+      "name": "浙江新闻",
+      "category": "地方频道",
+      "ttfb_ms": 62,
+      "kbps": 4297.4,
+      "ratio": 8.2,
+      "backups": 1
+    },
+    {
+      "name": "台视新闻",
+      "category": "新闻频道",
+      "ttfb_ms": 67,
+      "kbps": 8720.0,
+      "ratio": 12.49,
+      "backups": 0
+    },
+    {
+      "name": "UniversalCrime",
+      "category": "国际及其他",
+      "ttfb_ms": 72,
+      "kbps": 60787.0,
+      "ratio": 86.96,
+      "backups": 0
+    },
+    {
+      "name": "东森超视",
+      "category": "其他",
+      "ttfb_ms": 77,
+      "kbps": 4044.7,
+      "ratio": 5.79,
+      "backups": 0
+    },
+    {
+      "name": "beINSPORTSXTRA",
+      "category": "国际及其他",
+      "ttfb_ms": 80,
+      "kbps": 83886.1,
+      "ratio": 120.12,
+      "backups": 0
+    },
+    {
+      "name": "ViuTV",
+      "category": "其他",
+      "ttfb_ms": 80,
+      "kbps": 24672.4,
+      "ratio": 0.0,
+      "backups": 1
+    },
+    {
+      "name": "Astro爱奇艺",
+      "category": "其他",
+      "ttfb_ms": 86,
+      "kbps": 38130.0,
+      "ratio": 88.73,
+      "backups": 0
+    },
+    {
+      "name": "CGTN",
+      "category": "央视频道",
+      "ttfb_ms": 95,
+      "kbps": 33554.4,
+      "ratio": 32.0,
+      "backups": 2
+    },
+    {
+      "name": "CINEMAX经典",
+      "category": "其他",
+      "ttfb_ms": 95,
+      "kbps": 4799.0,
+      "ratio": 5.19,
+      "backups": 0
+    },
+    {
+      "name": "TVBS新闻",
+      "category": "新闻频道",
+      "ttfb_ms": 96,
+      "kbps": 24966.1,
+      "ratio": 35.75,
+      "backups": 0
+    },
+    {
+      "name": "CINEMAX精选",
+      "category": "其他",
+      "ttfb_ms": 99,
+      "kbps": 5548.0,
+      "ratio": 6.62,
+      "backups": 0
+    },
+    {
+      "name": "NTDTVCanada",
+      "category": "国际及其他",
+      "ttfb_ms": 101,
+      "kbps": 73584.3,
+      "ratio": 188.49,
+      "backups": 0
+    },
+    {
+      "name": "AstroAOD",
+      "category": "其他",
+      "ttfb_ms": 101,
+      "kbps": 72315.6,
+      "ratio": 168.28,
+      "backups": 0
+    }
+  ],
+  "top_speed": [
+    {
+      "name": "动漫",
+      "kbps": 83886.1,
+      "ttfb_ms": 1309,
+      "backups": 0
+    },
+    {
+      "name": "上海点掌财经",
+      "kbps": 83886.1,
+      "ttfb_ms": 630,
+      "backups": 0
+    },
+    {
+      "name": "Reuters",
+      "kbps": 83886.1,
+      "ttfb_ms": 132,
+      "backups": 0
+    },
+    {
+      "name": "经典破案剧代练王者",
+      "kbps": 83886.1,
+      "ttfb_ms": 653,
+      "backups": 0
+    },
+    {
+      "name": "爆笑小品大合集",
+      "kbps": 83886.1,
+      "ttfb_ms": 892,
+      "backups": 0
+    },
+    {
+      "name": "France24Français",
+      "kbps": 83886.1,
+      "ttfb_ms": 559,
+      "backups": 0
+    },
+    {
+      "name": "France24English",
+      "kbps": 83886.1,
+      "ttfb_ms": 559,
+      "backups": 0
+    },
+    {
+      "name": "苹果工会招募主播",
+      "kbps": 83886.1,
+      "ttfb_ms": 1272,
+      "backups": 0
+    },
+    {
+      "name": "斗破苍穹~24H玄幻剧",
+      "kbps": 83886.1,
+      "ttfb_ms": 985,
+      "backups": 0
+    },
+    {
+      "name": "TVBRICSChinese",
+      "kbps": 83886.1,
+      "ttfb_ms": 1293,
+      "backups": 0
+    }
+  ]
+}
